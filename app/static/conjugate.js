@@ -21,63 +21,14 @@ const NO_FORM = "-";
  * is LexicRo's own work rather than the underlying library's. */
 const OPEN_BY_DEFAULT = new Set(["indicativ", "condițional", "imperativ"]);
 
-/* The order moods are shown in. The API serialises its JSON with sorted keys,
- * so iterating the response puts `indicativ` fourth and `condițional` last --
- * alphabetical order is not an order anyone reads a paradigm in. This is the
- * grammatical order, and it is ours to choose because it is presentation.
- * Anything the API adds later that is not listed here still renders, after
- * these, rather than vanishing. */
-const MOOD_ORDER = [
-  "indicativ",
-  "conjunctiv",
-  "condițional",
-  "imperativ",
-  "infinitiv",
-  "gerunziu",
-  "participiu",
-];
-
-function orderedMoods(moods) {
-  const names = Object.keys(moods);
-  const known = MOOD_ORDER.filter((m) => names.includes(m));
-  const rest = names.filter((m) => !MOOD_ORDER.includes(m)).sort();
-  return known.concat(rest);
-}
-
-/* The order tenses are shown in, for the same reason as MOOD_ORDER above.
- * The API's sorted keys put `perfect` before `prezent` in `conjunctiv`, so the
- * subjunctive card read past-then-present while `condițional` -- which LexicRo
- * derives itself, and whose keys happen to sort the right way round -- read
- * present-then-past. Two moods side by side, disagreeing about where a
- * paradigm starts.
- *
- * This is the order a paradigm is taught in: present, then the past tenses by
- * increasing distance, then future. Anything the API adds later that is not
- * listed here still renders, after these, rather than vanishing. */
-const TENSE_ORDER = [
-  "prezent",
-  "imperfect",
-  "perfect-compus",
-  "perfect-simplu",
-  "mai-mult-ca-perfect",
-  "perfect",
-  "viitor-1",
-  "viitor-1-popular",
-  "viitor-2",
-  "viitor-2-popular",
-  "imperativ",
-  "negativ",
-  "afirmativ",
-  "gerunziu",
-  "participiu",
-];
-
-function orderedTenses(tenses) {
-  const names = Object.keys(tenses);
-  const known = TENSE_ORDER.filter((t) => names.includes(t));
-  const rest = names.filter((t) => !TENSE_ORDER.includes(t)).sort();
-  return known.concat(rest);
-}
+/* Moods and tenses render in the order the API sends them. Since API 0.6.11
+ * that is paradigm order -- moods indicativ, conjunctiv, condițional, ...;
+ * tenses present, then the past by increasing distance, then future -- a
+ * documented commitment on /guide/conjugate, pinned by the API's tests. Until
+ * then the API passed verbecc's alphabetical order through, and this file
+ * carried its own MOOD_ORDER/TENSE_ORDER to fix it (e0f3a4c). The demo's
+ * backend passes the JSON through without re-sorting, and Object.keys keeps
+ * the order the keys arrived in, so there is nothing left to reorder here. */
 
 async function conjugateVerb(verb) {
   const response = await fetch("/api/conjugate", {
@@ -380,7 +331,7 @@ function moodBlock(name, tenses, scopedNotes, wrongForms, contradicting) {
     return grid;
   };
 
-  const names = orderedTenses(tenses);
+  const names = Object.keys(tenses);
 
   // A mood with more than a couple of tenses shows its present tense and puts
   // the rest one click away. In practice this fires only on `indicativ`, which
@@ -441,7 +392,7 @@ function render(data) {
   const moods = data.moods || {};
   const wrongForms = knownWrongForms(data);
   const contradicting = contradictingTenses(data);
-  for (const mood of orderedMoods(moods)) {
+  for (const mood of Object.keys(moods)) {
     target.appendChild(
       moodBlock(
         mood, moods[mood], notes.filter((n) => n.scope === mood), wrongForms, contradicting
