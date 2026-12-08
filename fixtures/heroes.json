@@ -1,5 +1,5 @@
 {
-  "model_version": "phase2-baseline-0.1+nlp0.4.3",
+  "model_version": "phase2-baseline-0.2+nlp0.5.0",
   "generated_at": "2026-12-08",
   "pairs": [
     {
@@ -7,7 +7,7 @@
       "a": {
         "text": "Pune sare în mâncare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1+nlp0.4.3",
+          "model_version": "phase2-baseline-0.2+nlp0.5.0",
           "truncated": false,
           "sentences": [
             {
@@ -54,7 +54,8 @@
                         "VerbForm": "Inf"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9479
                 },
                 {
                   "form": "sare",
@@ -89,7 +90,8 @@
                         "VerbForm": "Fin"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9952
                 },
                 {
                   "form": "în",
@@ -99,7 +101,8 @@
                     "AdpType": "Prep",
                     "Case": "Acc"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.999
                 },
                 {
                   "form": "mâncare",
@@ -111,14 +114,16 @@
                     "Gender": "Fem",
                     "Number": "Sing"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.998
                 },
                 {
                   "form": ".",
                   "lemma": ".",
                   "upos": "PUNCT",
                   "feats": {},
-                  "source": "model"
+                  "source": "model",
+                  "confidence": 0.9992
                 }
               ]
             }
@@ -128,7 +133,7 @@
       "b": {
         "text": "Pisica sare pe masă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1+nlp0.4.3",
+          "model_version": "phase2-baseline-0.2+nlp0.5.0",
           "truncated": false,
           "sentences": [
             {
@@ -143,7 +148,8 @@
                     "Gender": "Fem",
                     "Number": "Sing"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.9966
                 },
                 {
                   "form": "sare",
@@ -179,7 +185,8 @@
                         "VerbForm": "Fin"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9724
                 },
                 {
                   "form": "pe",
@@ -189,7 +196,8 @@
                     "AdpType": "Prep",
                     "Case": "Acc"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.9989
                 },
                 {
                   "form": "masă",
@@ -224,14 +232,16 @@
                         "Number": "Sing"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9982
                 },
                 {
                   "form": ".",
                   "lemma": ".",
                   "upos": "PUNCT",
                   "feats": {},
-                  "source": "model"
+                  "source": "model",
+                  "confidence": 0.9993
                 }
               ]
             }
@@ -244,7 +254,7 @@
       "a": {
         "text": "Constanța are un port mare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1+nlp0.4.3",
+          "model_version": "phase2-baseline-0.2+nlp0.5.0",
           "truncated": false,
           "sentences": [
             {
@@ -271,7 +281,8 @@
                         "Number": "Sing"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9975
                 },
                 {
                   "form": "are",
@@ -307,7 +318,8 @@
                         "VerbForm": "Fin"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9908
                 },
                 {
                   "form": "un",
@@ -319,7 +331,8 @@
                     "Number": "Sing",
                     "PronType": "Ind"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.9945
                 },
                 {
                   "form": "port",
@@ -352,7 +365,8 @@
                         "VerbForm": "Fin"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9974
                 },
                 {
                   "form": "mare",
@@ -396,14 +410,16 @@
                         "Number": "Sing"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9652
                 },
                 {
                   "form": ".",
                   "lemma": ".",
                   "upos": "PUNCT",
                   "feats": {},
-                  "source": "model"
+                  "source": "model",
+                  "confidence": 0.9993
                 }
               ]
             }
@@ -413,7 +429,7 @@
       "b": {
         "text": "Eu port o cămașă albă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1+nlp0.4.3",
+          "model_version": "phase2-baseline-0.2+nlp0.5.0",
           "truncated": false,
           "sentences": [
             {
@@ -451,7 +467,8 @@
                         "Strength": "Strong"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9651
                 },
                 {
                   "form": "port",
@@ -486,7 +503,8 @@
                         "VerbForm": "Fin"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9926
                 },
                 {
                   "form": "o",
@@ -542,7 +560,8 @@
                         "Person": "3"
                       }
                     }
-                  ]
+                  ],
+                  "confidence": 0.9964
                 },
                 {
                   "form": "cămașă",
@@ -554,7 +573,8 @@
                     "Gender": "Fem",
                     "Number": "Sing"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.998
                 },
                 {
                   "form": "albă",
@@ -567,14 +587,16 @@
                     "Gender": "Fem",
                     "Number": "Sing"
                   },
-                  "source": "lexicon"
+                  "source": "lexicon",
+                  "confidence": 0.9973
                 },
                 {
                   "form": ".",
                   "lemma": ".",
                   "upos": "PUNCT",
                   "feats": {},
-                  "source": "model"
+                  "source": "model",
+                  "confidence": 0.9993
                 }
               ]
             }
