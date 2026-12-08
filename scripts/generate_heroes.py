@@ -62,7 +62,12 @@ def main() -> int:
     headers = {"X-API-Key": settings.api_key, "Content-Type": "application/json"}
 
     with httpx.Client(timeout=30.0) as client:
-        version = client.get(f"{settings.api_base}/analyze/info").json()["model_version"]
+        # With the key, like every other call here: unkeyed, this counts against
+        # the anonymous limit (10/day per address) and a 429 body has no
+        # model_version (2026-12-08).
+        info = client.get(f"{settings.api_base}/analyze/info", headers=headers)
+        info.raise_for_status()
+        version = info.json()["model_version"]
 
         pairs, failures = [], []
         for form, text_a, text_b in PAIRS:
