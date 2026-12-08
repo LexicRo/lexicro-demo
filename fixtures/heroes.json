@@ -1,13 +1,13 @@
 {
-  "model_version": "phase2-baseline-0.1",
-  "generated_at": "2026-08-24",
+  "model_version": "phase2-baseline-0.1+nlp0.4.1",
+  "generated_at": "2026-12-08",
   "pairs": [
     {
       "form": "sare",
       "a": {
         "text": "Pune sare în mâncare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1",
+          "model_version": "phase2-baseline-0.1+nlp0.4.1",
           "truncated": false,
           "sentences": [
             {
@@ -128,7 +128,7 @@
       "b": {
         "text": "Pisica sare pe masă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1",
+          "model_version": "phase2-baseline-0.1+nlp0.4.1",
           "truncated": false,
           "sentences": [
             {
@@ -244,7 +244,7 @@
       "a": {
         "text": "Constanța are un port mare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1",
+          "model_version": "phase2-baseline-0.1+nlp0.4.1",
           "truncated": false,
           "sentences": [
             {
@@ -254,7 +254,24 @@
                   "lemma": "Constanța",
                   "upos": "PROPN",
                   "feats": {},
-                  "source": "model"
+                  "source": "lexicon",
+                  "candidates": [
+                    {
+                      "lemma": "Constanța",
+                      "upos": "PROPN",
+                      "feats": {}
+                    },
+                    {
+                      "lemma": "constanță",
+                      "upos": "NOUN",
+                      "feats": {
+                        "Case": "Acc,Nom",
+                        "Definite": "Def",
+                        "Gender": "Fem",
+                        "Number": "Sing"
+                      }
+                    }
+                  ]
                 },
                 {
                   "form": "are",
@@ -396,7 +413,7 @@
       "b": {
         "text": "Eu port o cămașă albă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.1",
+          "model_version": "phase2-baseline-0.1+nlp0.4.1",
           "truncated": false,
           "sentences": [
             {
@@ -537,7 +554,7 @@
                     "Gender": "Fem",
                     "Number": "Sing"
                   },
-                  "source": "model"
+                  "source": "lexicon"
                 },
                 {
                   "form": "albă",
