@@ -1,13 +1,13 @@
 {
-  "model_version": "phase2-baseline-0.2+nlp0.5.0",
-  "generated_at": "2026-12-08",
+  "model_version": "phase2-baseline-0.3+nlp0.6.0",
+  "generated_at": "2026-12-10",
   "pairs": [
     {
       "form": "sare",
       "a": {
         "text": "Pune sare în mâncare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.2+nlp0.5.0",
+          "model_version": "phase2-baseline-0.3+nlp0.6.0",
           "truncated": false,
           "sentences": [
             {
@@ -55,7 +55,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9479
+                  "confidence": 0.9165
                 },
                 {
                   "form": "sare",
@@ -91,7 +91,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9952
+                  "confidence": 0.9916
                 },
                 {
                   "form": "în",
@@ -102,7 +102,7 @@
                     "Case": "Acc"
                   },
                   "source": "lexicon",
-                  "confidence": 0.999
+                  "confidence": 0.9992
                 },
                 {
                   "form": "mâncare",
@@ -133,7 +133,7 @@
       "b": {
         "text": "Pisica sare pe masă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.2+nlp0.5.0",
+          "model_version": "phase2-baseline-0.3+nlp0.6.0",
           "truncated": false,
           "sentences": [
             {
@@ -149,7 +149,7 @@
                     "Number": "Sing"
                   },
                   "source": "lexicon",
-                  "confidence": 0.9966
+                  "confidence": 0.9963
                 },
                 {
                   "form": "sare",
@@ -186,7 +186,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9724
+                  "confidence": 0.9637
                 },
                 {
                   "form": "pe",
@@ -233,7 +233,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9982
+                  "confidence": 0.9971
                 },
                 {
                   "form": ".",
@@ -241,7 +241,7 @@
                   "upos": "PUNCT",
                   "feats": {},
                   "source": "model",
-                  "confidence": 0.9993
+                  "confidence": 0.9992
                 }
               ]
             }
@@ -254,7 +254,7 @@
       "a": {
         "text": "Constanța are un port mare.",
         "analysis": {
-          "model_version": "phase2-baseline-0.2+nlp0.5.0",
+          "model_version": "phase2-baseline-0.3+nlp0.6.0",
           "truncated": false,
           "sentences": [
             {
@@ -282,7 +282,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9975
+                  "confidence": 0.997
                 },
                 {
                   "form": "are",
@@ -319,7 +319,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9908
+                  "confidence": 0.9894
                 },
                 {
                   "form": "un",
@@ -332,7 +332,7 @@
                     "PronType": "Ind"
                   },
                   "source": "lexicon",
-                  "confidence": 0.9945
+                  "confidence": 0.9936
                 },
                 {
                   "form": "port",
@@ -366,7 +366,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9974
+                  "confidence": 0.996
                 },
                 {
                   "form": "mare",
@@ -411,7 +411,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9652
+                  "confidence": 0.9743
                 },
                 {
                   "form": ".",
@@ -429,7 +429,7 @@
       "b": {
         "text": "Eu port o cămașă albă.",
         "analysis": {
-          "model_version": "phase2-baseline-0.2+nlp0.5.0",
+          "model_version": "phase2-baseline-0.3+nlp0.6.0",
           "truncated": false,
           "sentences": [
             {
@@ -468,7 +468,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9651
+                  "confidence": 0.9628
                 },
                 {
                   "form": "port",
@@ -504,7 +504,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9926
+                  "confidence": 0.9814
                 },
                 {
                   "form": "o",
@@ -561,7 +561,7 @@
                       }
                     }
                   ],
-                  "confidence": 0.9964
+                  "confidence": 0.997
                 },
                 {
                   "form": "cămașă",
@@ -574,7 +574,7 @@
                     "Number": "Sing"
                   },
                   "source": "lexicon",
-                  "confidence": 0.998
+                  "confidence": 0.9977
                 },
                 {
                   "form": "albă",
@@ -588,7 +588,7 @@
                     "Number": "Sing"
                   },
                   "source": "lexicon",
-                  "confidence": 0.9973
+                  "confidence": 0.997
                 },
                 {
                   "form": ".",
@@ -596,7 +596,7 @@
                   "upos": "PUNCT",
                   "feats": {},
                   "source": "model",
-                  "confidence": 0.9993
+                  "confidence": 0.9992
                 }
               ]
             }
